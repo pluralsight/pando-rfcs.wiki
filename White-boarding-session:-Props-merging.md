@@ -29,7 +29,7 @@ What can we do within the Pando internal tools (non-user facing) can we create t
 
 ## Idea session (15 min)
 
-_IDEA: How can can we make Pando libraries easier/faster to write without using components?_
+_IDEA: How can can we make Pando libraries easier/faster to write without using components? We support the use of components, but initially, they might not always be the answer to all problems._
 
 - Something _like_ class merging except using prop merging that's compatible for any Pando API (C)
 - Return a fleshed out component in X framework (similar to the concept of what React does for JSX tags)? (C)
