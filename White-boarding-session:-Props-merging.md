@@ -9,10 +9,12 @@ Example:
     label: props.label,
   })
   const listItem = getMenuItemProps()
+
   function onTriggerBlur(e) {
     submenuNavProps.trigger.onBlur(e)
     rovingTabIndexProps.onBlur(e)
   }
+
   return (
     <li {...listItem.menuListItem}>
       <button
@@ -31,14 +33,29 @@ What can we do within the Pando internal tools (non-user facing) can we create t
 
 _IDEA: How can can we make Pando libraries easier/faster to write without using components? We support the use of components, but initially, they might not always be the answer to all problems._
 
-- Something _like_ class merging except using prop merging that's compatible for any Pando API (C)
-- Return a fleshed out component in X framework (similar to the concept of what React does for JSX tags)? (C)
-- Return something functional that applies properties rather than returns them (T)
-- Allow API chaining (vanilla JS APIs, `.map().filter()`)? (C)
-- Create a multi-language plugin that allows a new syntax that interprets multiple API's and creates the props[^1] (C)
-- Higher Order helper that combines everything on the user-side (T)
+1. Something _like_ class merging except using prop merging that's compatible for any Pando API (C)
+  - Can use only in HS, or...combine with HS and RU hooks 
+2. :warning: Return a fleshed out component in X framework (similar to the concept of what React does for JSX tags)? (C)
+3. :warning: Return something functional that applies properties rather than returns them (T)
+  - Similar to #2, however...future React has [deprecated all functional component helper APIs]
+  - Create custom helper that returns X component from X framework?
+(https://beta.reactjs.org/reference/react/legacy)
+4. Allow API chaining (vanilla JS APIs, `.map().filter()`)? (C)
+5. Create a multi-language plugin that allows a new syntax that interprets multiple API's and creates the props[^1] (C)
+  - Requires pre-processing to be used in user's setup
+  - Would also eliminate the need for using functional helpers for people who are struggling with the concept of headless APIs
+6. :warning: Higher Order helper that combines everything on the user-side (T)
+7. Just provide a new API that does it all for X specific use case (C)
+  - Instead of importing 4 APIs, the user imports 1 that's for a very specific use case that combines them all internally (lego block specifically for lighting)
 
-[^1]: Each framework would use a unique prop that utilizes a plugin Pando provides that allows them to natively write a new prop/attr on a component that would list the API's like a class (or similar).
+--
+
+[^1]: Each framework would use a unique prop/attribute that utilizes a plugin Pando provides that allows them to natively write a new prop/attribute on a component that would list the API's like a class (or similar).
+
+```jsx
+// Custom Pando plugin would allow React/X framework to interpret attribute "pando:btn"
+<button pando:btn>Special Button with multiple Helpers</button>
+```
 
 ## Action Items
 Return next week to either continue idea session or eliminate/accept current ideas.
