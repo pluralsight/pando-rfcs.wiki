@@ -65,4 +65,4 @@ _IDEA: How can can we make Pando libraries easier/faster to write without using 
 ```
 
 ## Action Items
-Return next week to either continue idea session or eliminate/accept current ideas.
+Return next week to eliminate/accept ideas to experiment with how they might actually work (pre-RFC).
