@@ -31,10 +31,12 @@ What can we do within the Pando internal tools (non-user facing) can we create t
 
 ## Idea session (15 min)
 
+The original design for HS is to create helper functions that return presentational meta (i.e. a11y and style related props), not dynamic meta (i.e. event handling, etc.).
+
 _IDEA: How can can we make Pando libraries easier/faster to write without using components? We support the use of components, but initially, they might not always be the answer to all problems._
 
-1. Something _like_ class merging except using prop merging that's compatible for any Pando API (C)
-  - Can use only in HS, or...combine with HS and RU hooks 
+1. Something _like_ class merging except using helper merging that's compatible for any Pando API (C)
+  - Can use only in HS, or...combine with HS and RU hooks
 2. :warning: Return a fleshed out component in X framework (similar to the concept of what React does for JSX tags)? (C)
 3. :warning: Return something functional that applies properties rather than returns them (T)
   - Similar to #2, however...future React has [deprecated all functional component helper APIs]
@@ -47,6 +49,11 @@ _IDEA: How can can we make Pando libraries easier/faster to write without using 
 6. :warning: Higher Order helper that combines everything on the user-side (T)
 7. Just provide a new API that does it all for X specific use case (C)
   - Instead of importing 4 APIs, the user imports 1 that's for a very specific use case that combines them all internally (lego block specifically for lighting)
+8. Do we update HS to now except dynamic meta (i.e. events, and default props)? (T)
+  - We are doing this in a minimal way in React Hooks
+  - There is a slight complication when we become more agnostic that will complicate the process (i.e. React, Vue, Angular, Svelte, HTML all have different props APIs). Should this matter?
+  - :warning: Might be a user API, not internal
+9. Do we create a vanilla JS hook to use internally that natively combines APIs (how JS functions like `reduce` accept callbacks)? (C)
 
 --
 
