@@ -1,3 +1,5 @@
+> "a well-designed system makes it easy to do the right things and annoying (but not impossible) to do the wrong things."
+
 # Context
 Currently, there are some HS API's that are designed to be combined with the use of React-utils hooks together. Depending on the API/use-case, the user experience can be overly cumbersome or visually exhaustive.
 
