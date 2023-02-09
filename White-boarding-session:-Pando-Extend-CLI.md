@@ -2,7 +2,7 @@
 
 ## Context
 
-Component libraries historically have an problem revolving around flexibility/scalability - no matter the team (MUI, Chakra, etc.) there is eventually a need to re-write/build. How can we build a tool that utilizes the power of Headless-styles to compliment a React components package to allow users to "extend" when they need more flexibility (vs. bloating components internally with extra logic eventually leading to a rebuild)?
+Component libraries historically have an problem revolving around flexibility/scalability - no matter the team (MUI, Chakra, etc.) there is eventually a need to re-write/build. How can we build a tool that utilizes the flexibility of Headless-styles to compliment a React components package to allow users to "extend" when they need more flexibility (vs. bloating components internally with extra logic eventually leading to a rebuild)?
 
 Example:
 ```text
